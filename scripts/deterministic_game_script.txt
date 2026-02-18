@@ -1,0 +1,12 @@
+# Deterministic regression script
+seed=2024
+players=2
+p0=human
+p1=ai
+
+# Suggested manual moves for player 0 when prompted:
+# 1) On first roll of 6, choose token 0 from nest.
+# 2) On next legal prompts, continue selecting move index 0.
+#
+# This script is intended for repeatable smoke tests with:
+#   ./build/ludo --players 2 --seed 2024
